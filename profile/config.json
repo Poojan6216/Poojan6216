@@ -1,0 +1,305 @@
+{
+  "username": "Poojan6216",
+  "name": "Poojan Patel",
+  "role": "AI Engineer",
+  "location": "San Jose, CA",
+  "tagline": "I build safety tools for AI agents that take real actions.",
+  "bio": "At Deloitte I work on a multi-agent system that tracks $10M+ a month of cloud and AI spend. Outside work I write open-source tools for agents that act on real systems: an MCP proxy, an approval gate, a crash-safe runtime and an eval checker.",
+  "focus": [
+    "LLM agents",
+    "MCP",
+    "Evals",
+    "Durable execution",
+    "Privacy"
+  ],
+  "now": {
+    "pinned": null,
+    "ignore": ["tune-box-media"],
+    "fallback": "Building open-source tools for AI agents"
+  },
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": {
+      "left": 0.265,
+      "top": 0.14,
+      "size": 0.47
+    },
+    "levels": [12, 24, 48, 104]
+  },
+  "sections": {
+    "journey": "Experience",
+    "toolkit": "Tools I use",
+    "numbers": "On GitHub",
+    "languages": "Languages",
+    "activity": "Contributions",
+    "work": "Projects"
+  },
+  "journey": [
+    {
+      "year": "2020",
+      "title": "Software Engineer",
+      "org": "Cognizant",
+      "note": "Python services and AWS pipelines"
+    },
+    {
+      "year": "2022",
+      "title": "M.S. Computer Science",
+      "org": "SUNY Binghamton",
+      "note": "Finished May 2024"
+    },
+    {
+      "year": "2024",
+      "title": "AI Engineer Intern",
+      "org": "Vosyn",
+      "note": "Served ML models on AWS"
+    },
+    {
+      "year": "2025",
+      "title": "AI Engineer",
+      "org": "Deloitte",
+      "note": "Multi-agent system, $10M+/mo spend"
+    },
+    {
+      "year": "2026",
+      "title": "Open source",
+      "org": "6 tools for agent safety",
+      "note": "Trilock, Clearance, SpecuNode and more"
+    }
+  ],
+  "toolkit": [
+    {
+      "label": "Agents and LLMs",
+      "items": [
+        {
+          "name": "Claude",
+          "icon": "claude"
+        },
+        {
+          "name": "MCP",
+          "icon": "modelcontextprotocol"
+        },
+        {
+          "name": "LangGraph",
+          "icon": "langgraph"
+        },
+        {
+          "name": "LangChain",
+          "icon": "langchain"
+        },
+        {
+          "name": "Hugging Face",
+          "icon": "huggingface"
+        },
+        {
+          "name": "PyTorch",
+          "icon": "pytorch"
+        }
+      ]
+    },
+    {
+      "label": "Backend and data",
+      "items": [
+        {
+          "name": "Python",
+          "icon": "python"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "typescript"
+        },
+        {
+          "name": "FastAPI",
+          "icon": "fastapi"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "postgresql"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "mongodb"
+        },
+        {
+          "name": "Temporal",
+          "icon": "temporal"
+        }
+      ]
+    },
+    {
+      "label": "Infra and testing",
+      "items": [
+        {
+          "name": "AWS",
+          "icon": "aws"
+        },
+        {
+          "name": "Docker",
+          "icon": "docker"
+        },
+        {
+          "name": "GitHub Actions",
+          "icon": "githubactions"
+        },
+        {
+          "name": "pytest",
+          "icon": "pytest"
+        }
+      ]
+    }
+  ],
+  "stats": ["commits", "prs", "contributions", "repos"],
+  "languages": {
+    "max": 5,
+    "exclude": []
+  },
+  "work": {
+    "title": "Open-source tools for AI agents",
+    "subtitle": "Each one ships with benchmark numbers, and most document the attacks that still get past them. Click a card to open the repo."
+  },
+  "projects": [
+    {
+      "name": "Trilock",
+      "kicker": "MCP security",
+      "repo": "Poojan6216/trilock",
+      "description": "An MCP proxy that assumes prompt injection will work and blocks the tool calls that would leak your data.",
+      "language": "Python",
+      "tags": [
+        "MCP",
+        "Prompt injection"
+      ],
+      "command": "pip install mcp-trilock",
+      "metric": {
+        "from": "62.5%",
+        "to": "11.7%",
+        "label": "attack success rate on AgentDojo, without and with Trilock"
+      }
+    },
+    {
+      "name": "Clearance",
+      "kicker": "Agent guardrails",
+      "repo": "Poojan6216/clearance",
+      "description": "Decides whether an agent's tool call can run without a human, with an error bound for each argument. If the data can't support one, it holds the call.",
+      "language": "Python",
+      "tags": [
+        "Conformal",
+        "MCP"
+      ],
+      "command": "pip install clearance-gate",
+      "metric": {
+        "from": "85.4%",
+        "to": "1.1%",
+        "label": "of trials went over the error budget (fixed 0.90 threshold vs Clearance)"
+      }
+    },
+    {
+      "name": "SpecuNode",
+      "kicker": "Durable execution",
+      "repo": "Poojan6216/specunode",
+      "description": "A runtime for agents that charge cards and send emails. After a crash it picks up where it left off without repeating an action.",
+      "language": "Python",
+      "tags": [
+        "LangGraph",
+        "Idempotency"
+      ],
+      "metric": {
+        "from": "49",
+        "to": "0",
+        "label": "extra side effects over 14 crash points, plain loop vs SpecuNode"
+      }
+    },
+    {
+      "name": "Tombstone",
+      "kicker": "Data deletion",
+      "repo": "Poojan6216/tombstone",
+      "description": "Finds one person's data across a RAG stack (chunks, embeddings, caches, LoRA weights), deletes it, and reports what it could and couldn't verify.",
+      "language": "Python",
+      "tags": [
+        "RAG",
+        "GDPR"
+      ],
+      "command": "pip install tombstone-erase",
+      "metric": {
+        "from": "92-100%",
+        "to": "0%",
+        "label": "of \"deleted\" vector data still readable on disk"
+      }
+    },
+    {
+      "name": "Benchlock",
+      "kicker": "LLM evals",
+      "repo": "Poojan6216/benchlock",
+      "description": "When an eval score drops, it tells you whether your system got worse or the LLM judge changed. The math holds even if you check every day.",
+      "language": "Python",
+      "tags": [
+        "LLM-as-judge",
+        "Statistics"
+      ],
+      "metric": {
+        "from": "20.8%",
+        "to": "0.0%",
+        "label": "false alarms on healthy pipelines, daily t-test vs Benchlock"
+      }
+    },
+    {
+      "name": "Attest",
+      "kicker": "Agent receipts",
+      "repo": "Poojan6216/attest",
+      "description": "A Chrome extension that checks what your AI agents say they did against your own Gmail and Calendar. Nothing leaves your browser.",
+      "language": "TypeScript",
+      "tags": [
+        "Chrome MV3",
+        "Privacy"
+      ],
+      "metric": {
+        "to": "0",
+        "label": "network requests with every option off, checked in CI"
+      }
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/ppatel6216"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/Poojan6216"
+    },
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:poojanpatel0403@gmail.com"
+    }
+  ],
+  "footer": {
+    "signoff": "Thanks for reading.",
+    "line": "If you're building agents that touch real systems, I'd like to hear about it. Email works best.",
+    "signature": "Poojan Patel"
+  },
+  "theme": {
+    "light": {
+      "card": "#FFFFFF",
+      "border": "#EBE2D4",
+      "text": "#2A2016",
+      "textSecondary": "#7B6B59",
+      "accent": "#A47A3F",
+      "deep": "#6E5029",
+      "soft": "#D9C3A0",
+      "ink": "#33251A",
+      "scale": ["#F1EADF", "#E0CCAA", "#C7A370", "#A47A3F", "#6E5029"]
+    },
+    "dark": {
+      "card": "#15110D",
+      "border": "#30281F",
+      "text": "#F8F4EE",
+      "textSecondary": "#A89886",
+      "accent": "#C9A46A",
+      "deep": "#8A6A3E",
+      "soft": "#E6D2AE",
+      "ink": "#FBF7F1",
+      "scale": ["#2A221A", "#4F3E28", "#7E623A", "#B48E56", "#E6D2AE"]
+    }
+  }
+}
