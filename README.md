@@ -7,10 +7,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/toolkit.svg"><img src="profile/cards/light/toolkit.svg" width="100%" alt="Tools I use. Agents and LLMs: Claude, MCP, LangGraph, LangChain, Hugging Face, PyTorch. Backend and data: Python, TypeScript, FastAPI, PostgreSQL, MongoDB, Temporal. Infra and testing: AWS, Docker, GitHub Actions, pytest."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/numbers.svg"><img src="profile/cards/light/numbers.svg" width="49%" alt="On GitHub: 511 commits, 77 pull requests, 478 contributions this year, 19 public repos."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/numbers.svg"><img src="profile/cards/light/numbers.svg" width="49%" alt="On GitHub: 512 commits, 2 pull requests, 479 contributions this year, 19 public repos."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/languages.svg"><img src="profile/cards/light/languages.svg" width="49%" alt="Languages: Python 68%, TypeScript 19%, HTML 10%, JavaScript 2%, CSS 1%."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/activity.svg"><img src="profile/cards/light/activity.svg" width="100%" alt="Contributions: 478 in the last 12 months. Current streak 1 day. Longest streak 10 days, Oct 1 to Oct 10, 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/activity.svg"><img src="profile/cards/light/activity.svg" width="100%" alt="Contributions: 479 in the last 12 months. Current streak 2 days. Longest streak 10 days, Oct 1 to Oct 10, 2026."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/work.svg"><img src="profile/cards/light/work.svg" width="100%" alt="Open-source tools for AI agents. Each one ships with benchmark numbers, and most document the attacks that still get past them. Click a card to open the repo."></picture>
 
