@@ -1,16 +1,16 @@
 <!-- Written by profile/render.mjs from profile/config.json. Edit the config, not this file. -->
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/header.svg"><img src="profile/cards/light/header.svg" width="100%" alt="Poojan Patel, AI Engineer based in San Jose, CA. I build safety tools for AI agents that take real actions. At Deloitte I work on a multi-agent system that tracks $10M+ a month of cloud and AI spend. Outside work I write open-source tools for agents that act on real systems: an MCP proxy, an approval gate, a crash-safe runtime and an eval checker. Currently working on Benchlock, last push Dec 14."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/header.svg"><img src="profile/cards/light/header.svg" width="100%" alt="Poojan Patel, AI Engineer based in San Jose, CA. I build safety tools for AI agents that take real actions. At Deloitte I work on a multi-agent system that tracks $10M+ a month of cloud and AI spend. Outside work I write open-source tools for agents that act on real systems: an MCP proxy, an approval gate, a crash-safe runtime and an eval checker. Currently working on Benchlock, last push Dec 13."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/journey.svg"><img src="profile/cards/light/journey.svg" width="100%" alt="Experience: 2020, Software Engineer, Cognizant; 2022, M.S. Computer Science, SUNY Binghamton; 2024, AI Engineer Intern, Vosyn; 2025, AI Engineer, Deloitte; 2026, Open source, 6 tools for agent safety."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/toolkit.svg"><img src="profile/cards/light/toolkit.svg" width="100%" alt="Tools I use. Agents and LLMs: Claude, MCP, LangGraph, LangChain, Hugging Face, PyTorch. Backend and data: Python, TypeScript, FastAPI, PostgreSQL, MongoDB, Temporal. Infra and testing: AWS, Docker, GitHub Actions, pytest."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/numbers.svg"><img src="profile/cards/light/numbers.svg" width="49%" alt="On GitHub: 511 commits, 2 pull requests, 478 contributions this year, 19 public repos."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/numbers.svg"><img src="profile/cards/light/numbers.svg" width="49%" alt="On GitHub: 511 commits, 77 pull requests, 478 contributions this year, 19 public repos."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/languages.svg"><img src="profile/cards/light/languages.svg" width="49%" alt="Languages: Python 68%, TypeScript 19%, HTML 10%, JavaScript 2%, CSS 1%."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/activity.svg"><img src="profile/cards/light/activity.svg" width="100%" alt="Contributions: 478 in the last 12 months. Current streak 2 days. Longest streak 10 days, Oct 1 to Oct 10, 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/activity.svg"><img src="profile/cards/light/activity.svg" width="100%" alt="Contributions: 478 in the last 12 months. Current streak 1 day. Longest streak 10 days, Oct 1 to Oct 10, 2026."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/work.svg"><img src="profile/cards/light/work.svg" width="100%" alt="Open-source tools for AI agents. Each one ships with benchmark numbers, and most document the attacks that still get past them. Click a card to open the repo."></picture>
 

@@ -1,6 +1,7 @@
 // Reads public GitHub data for the cards and saves it to profile/data/github.json.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { localDate } from './lib/data.mjs';
 
 const DIR = import.meta.dirname;
 const cfg = JSON.parse(await readFile(join(DIR, 'config.json'), 'utf8'));
@@ -97,7 +98,7 @@ const calendar = user.contributionsCollection.contributionCalendar.weeks
 const data = {
   sample: false,
   login,
-  fetchedAt: now.toISOString().slice(0, 10),
+  fetchedAt: localDate(now, cfg.timezone),
   totals: {
     commits,
     prs: user.pullRequests.totalCount,
@@ -108,7 +109,7 @@ const data = {
   },
   languages: [...languages.values()].sort((a, b) => b.size - a.size),
   calendar,
-  current: latest ? { repo: latest.name, pushedAt: latest.pushedAt.slice(0, 10) } : null,
+  current: latest ? { repo: latest.name, pushedAt: latest.pushedAt } : null,
 };
 
 await mkdir(join(DIR, 'data'), { recursive: true });

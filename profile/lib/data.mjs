@@ -10,6 +10,12 @@ const parse = (d) => Date.parse(`${d}T00:00:00Z`);
 
 export const monthName = (d) => MONTHS[new Date(parse(d)).getUTCMonth()];
 
+// The calendar date (YYYY-MM-DD) of a timestamp in the given time zone. GitHub reports times in UTC,
+// so an evening push in the US would otherwise land on the next day.
+export function localDate(timestamp, timeZone = 'UTC') {
+  return new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(timestamp));
+}
+
 export function formatDay(d, withYear = false) {
   const t = new Date(parse(d));
   return `${MONTHS[t.getUTCMonth()]} ${t.getUTCDate()}${withYear ? `, ${t.getUTCFullYear()}` : ''}`;

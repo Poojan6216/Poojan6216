@@ -3,6 +3,7 @@
   "name": "Poojan Patel",
   "role": "AI Engineer",
   "location": "San Jose, CA",
+  "timezone": "America/Boise",
   "tagline": "I build safety tools for AI agents that take real actions.",
   "bio": "At Deloitte I work on a multi-agent system that tracks $10M+ a month of cloud and AI spend. Outside work I write open-source tools for agents that act on real systems: an MCP proxy, an approval gate, a crash-safe runtime and an eval checker.",
   "focus": [

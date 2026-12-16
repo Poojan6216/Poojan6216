@@ -1,7 +1,7 @@
 // Every card on the profile. Each function returns { svg, alt } for one theme (light or dark).
 import { Card, frame, measure, num, seeded, wrap } from './core.mjs';
 import { icon } from './icons.mjs';
-import { formatDay, formatRange, languageShares, levelFor, monthName, streaks } from './data.mjs';
+import { formatDay, formatRange, languageShares, levelFor, localDate, monthName, streaks } from './data.mjs';
 
 const FULL = 1280;
 const HALF = 630;
@@ -102,11 +102,12 @@ function currentWork(cfg, data, t) {
   const cur = data.sample ? null : data.current;
   if (!cur) return [{ text: now.fallback ?? 'Building open-source tools', fill: t.text2 }];
   const named = cfg.projects.find((p) => p.repo.split('/')[1].toLowerCase() === cur.repo.toLowerCase());
-  const sameYear = cur.pushedAt.slice(0, 4) === data.fetchedAt.slice(0, 4);
+  const pushed = localDate(cur.pushedAt, cfg.timezone);
+  const sameYear = pushed.slice(0, 4) === data.fetchedAt.slice(0, 4);
   return [
     { text: 'Currently working on ', fill: t.text2 },
     { text: named?.name ?? cur.repo, weight: 600 },
-    { text: `, last push ${formatDay(cur.pushedAt, !sameYear)}`, fill: t.text2 },
+    { text: `, last push ${formatDay(pushed, !sameYear)}`, fill: t.text2 },
   ];
 }
 
