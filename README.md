@@ -1,7 +1,7 @@
 <!-- Written by profile/render.mjs from profile/config.json. Edit the config, not this file. -->
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/header.svg"><img src="profile/cards/light/header.svg" width="100%" alt="Poojan Patel, AI Engineer based in San Jose, CA. I build safety tools for AI agents that take real actions. At Deloitte I work on a multi-agent system that tracks $10M+ a month of cloud and AI spend. Outside work I write open-source tools for agents that act on real systems: an MCP proxy, an approval gate, a crash-safe runtime and an eval checker. Currently working on Benchlock, last push Dec 13."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/header.svg"><img src="profile/cards/light/header.svg" width="100%" alt="Poojan Patel, AI Engineer based in San Jose, CA. I build safety tools for AI agents that take real actions. At Deloitte I work on a multi-agent system that tracks $10M+ a month of cloud and AI spend. Outside work I write open-source tools for agents that act on real systems: an MCP proxy, an approval gate, a crash-safe runtime and an eval checker. Currently working on Attest, last push Dec 16."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dark/journey.svg"><img src="profile/cards/light/journey.svg" width="100%" alt="Experience: 2020, Software Engineer, Cognizant; 2022, M.S. Computer Science, SUNY Binghamton; 2024, AI Engineer Intern, Vosyn; 2025, AI Engineer, Deloitte; 2026, Open source, 6 tools for agent safety."></picture>
 
