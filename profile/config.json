@@ -58,13 +58,19 @@
       "year": "2025",
       "title": "AI Engineer",
       "org": "Deloitte",
-      "note": "Multi-agent system, $10M+/mo spend"
+      "note": "Agents for $10M+/mo spend"
     },
     {
       "year": "2026",
       "title": "Open source",
       "org": "6 tools for agent safety",
-      "note": "Trilock, Clearance, SpecuNode and more"
+      "note": "Trilock, Clearance and more"
+    },
+    {
+      "year": "2027",
+      "title": "Open source",
+      "org": "Tally (in progress)",
+      "note": "Finds what AI clinical notes omit"
     }
   ],
   "toolkit": [
